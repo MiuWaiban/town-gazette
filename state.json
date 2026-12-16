@@ -1,0 +1,21 @@
+{
+  "prices": {
+    "云杉蜂蜜": 38.0,
+    "梯田苹果": 6.5,
+    "手工面包": 3.6,
+    "溪鱼干": 23.0,
+    "羊毛线": 16.4,
+    "松子": 46.0,
+    "山茶油": 28.0
+  },
+  "bridge": 20,
+  "cat": "home",
+  "bakery": "tasting",
+  "recent": [
+    "bridge",
+    "bakery-taste",
+    "market-day"
+  ],
+  "market_day_counter": 1,
+  "weather": "小雪，屋顶积白"
+}
